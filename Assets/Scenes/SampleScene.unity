@@ -277,6 +277,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &82990134
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 82990136}
+  - component: {fileID: 82990135}
+  m_Layer: 0
+  m_Name: SistemaPreparacionComida
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &82990135
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 82990134}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 693a8b7dd27c81a4a94eef9f9505082b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaPreparacion
+  tiempoPreparacion: 8
+--- !u!4 &82990136
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 82990134}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.86664, y: 1.47603, z: -0.25955}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &90817184
 GameObject:
   m_ObjectHideFlags: 0
@@ -308,6 +353,97 @@ Transform:
   m_Children: []
   m_Father: {fileID: 807979989}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &117822925
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 117822926}
+  - component: {fileID: 117822927}
+  m_Layer: 0
+  m_Name: moto3
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &117822926
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117822925}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.3, y: -7.33, z: 0}
+  m_LocalScale: {x: -0.25281486, y: 0.25281486, z: 0.25281486}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1058091352}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &117822927
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 117822925}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 4851273947426791366, guid: a31863dfa31a78e4683ab30b36c20a4d, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &170397171
 GameObject:
   m_ObjectHideFlags: 0
@@ -2180,8 +2316,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 633032137}
+  - component: {fileID: 633032138}
   m_Layer: 0
-  m_Name: puntoMostrador
+  m_Name: puntoRecogida
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2196,12 +2333,24 @@ Transform:
   m_GameObject: {fileID: 633032136}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.4357241, y: 0.32818133, z: 0}
+  m_LocalPosition: {x: -1.268, y: 0.32818133, z: 0}
   m_LocalScale: {x: 0.43986136, y: 0.048016734, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1150952904}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &633032138
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 633032136}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc4dbacf8806efe4da886437efe88937, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ComprobarPunto
 --- !u!1 &633717796
 GameObject:
   m_ObjectHideFlags: 0
@@ -2592,7 +2741,7 @@ GameObject:
   - component: {fileID: 864292526}
   - component: {fileID: 864292530}
   m_Layer: 0
-  m_Name: REPARTIDOR
+  m_Name: repartidor
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2723,7 +2872,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -7967837888290613934, guid: 9443ee8be98e87b4e952ea614f813ac4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -2796,7 +2945,7 @@ MonoBehaviour:
         references:
         - fieldName: Action
           value:
-            rid: -2
+            rid: 6670748102051496111
           fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
             Culture=neutral, PublicKeyToken=null
         parentIds:
@@ -2825,18 +2974,19 @@ MonoBehaviour:
         - 68baecbb-f1fd-47ee-b1b7-19d0d208de8c
       - name: PedirComida
         id: cea5e0f8-d210-4a89-a4e3-b39c5eb695f9
-        position: {x: 1028, y: 843}
+        position: {x: 1171, y: 875}
         node:
           rid: 6670748097107984460
         references:
         - fieldName: Action
           value:
-            rid: -2
+            rid: 6670748102051495939
           fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
             Culture=neutral, PublicKeyToken=null
         parentIds:
         - c239ecfc-247a-43e7-a11e-28f94a505c2e
-        childIds: []
+        childIds:
+        - 88d85918-d2f9-485f-b803-bd5a1f30beb6
       - name: LlegaTurno
         id: c239ecfc-247a-43e7-a11e-28f94a505c2e
         position: {x: 806, y: 835}
@@ -2857,10 +3007,264 @@ MonoBehaviour:
         - 68baecbb-f1fd-47ee-b1b7-19d0d208de8c
         childIds:
         - cea5e0f8-d210-4a89-a4e3-b39c5eb695f9
+      - name: "EsperarPreparaci\xF3n"
+        id: c226d47f-a4a4-401c-b753-3e91a612cd6a
+        position: {x: 1609, y: 94}
+        node:
+          rid: 6670748102051495938
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051496115
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 68ff2196-c0cb-493e-a89c-60576f987b2a
+        childIds:
+        - 73b689be-6bac-4d91-ab43-ae4356df0384
+      - name: Pide
+        id: 88d85918-d2f9-485f-b803-bd5a1f30beb6
+        position: {x: 1179, y: 694}
+        node:
+          rid: 6670748102051495940
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - cea5e0f8-d210-4a89-a4e3-b39c5eb695f9
+        childIds:
+        - 4464a3e9-662c-4982-9c1c-86e80c081133
+      - name: RealizarPedido
+        id: 4464a3e9-662c-4982-9c1c-86e80c081133
+        position: {x: 1199, y: 546}
+        node:
+          rid: 6670748102051495941
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051495942
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 88d85918-d2f9-485f-b803-bd5a1f30beb6
+        childIds:
+        - 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
+      - name: DespuesDePedir
+        id: 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
+        position: {x: 1204, y: 386}
+        node:
+          rid: 6670748102051495943
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 4464a3e9-662c-4982-9c1c-86e80c081133
+        childIds:
+        - 09495590-b8b7-4a16-aed4-0135194cd78a
+      - name: PedidoPreparado
+        id: 73b689be-6bac-4d91-ab43-ae4356df0384
+        position: {x: 1628, y: 284}
+        node:
+          rid: 6670748102051495944
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - c226d47f-a4a4-401c-b753-3e91a612cd6a
+        childIds:
+        - f81f0f55-fc9b-4516-b5b0-a39174472049
+      - name: RecogerComida
+        id: f81f0f55-fc9b-4516-b5b0-a39174472049
+        position: {x: 1602, y: 455}
+        node:
+          rid: 6670748102051495945
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051495946
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 73b689be-6bac-4d91-ab43-ae4356df0384
+        childIds:
+        - 6aa2eb06-cddb-4934-95b8-510ab28f76e2
+      - name: TomarPedido
+        id: 76fb38b0-33df-45f6-913b-7e7b204a7b87
+        position: {x: 1604, y: 805}
+        node:
+          rid: 6670748102051495947
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051495949
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 6aa2eb06-cddb-4934-95b8-510ab28f76e2
+        childIds:
+        - 94218fee-e2d7-4313-97f4-7c871aae11a5
+      - name: IrAlPuntoRecogida
+        id: 6aa2eb06-cddb-4934-95b8-510ab28f76e2
+        position: {x: 1603, y: 617}
+        node:
+          rid: 6670748102051495948
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - f81f0f55-fc9b-4516-b5b0-a39174472049
+        childIds:
+        - 76fb38b0-33df-45f6-913b-7e7b204a7b87
+      - name: EsperarMoto
+        id: 94218fee-e2d7-4313-97f4-7c871aae11a5
+        position: {x: 1606, y: 993}
+        node:
+          rid: 6670748102051495950
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 76fb38b0-33df-45f6-913b-7e7b204a7b87
+        childIds:
+        - 80c621b0-412b-4e00-a73f-174fd9cab549
+      - name: EsperarMoto
+        id: 80c621b0-412b-4e00-a73f-174fd9cab549
+        position: {x: 1933, y: 1002}
+        node:
+          rid: 6670748102051495951
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051496110
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 94218fee-e2d7-4313-97f4-7c871aae11a5
+        childIds:
+        - 3f7be9ca-7997-457c-8c79-aac71e430897
+      - name: MotoLibre
+        id: 3f7be9ca-7997-457c-8c79-aac71e430897
+        position: {x: 1951, y: 787}
+        node:
+          rid: 6670748102051496062
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 80c621b0-412b-4e00-a73f-174fd9cab549
+        childIds:
+        - e740de4d-0eb7-4107-8154-c0e59809d3cd
+      - name: IrMoto
+        id: e740de4d-0eb7-4107-8154-c0e59809d3cd
+        position: {x: 1951, y: 574}
+        node:
+          rid: 6670748102051496063
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051496116
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 3f7be9ca-7997-457c-8c79-aac71e430897
+        childIds: []
+      - name: TerminarAtencion
+        id: 09495590-b8b7-4a16-aed4-0135194cd78a
+        position: {x: 1234, y: 204}
+        node:
+          rid: 6670748102051496112
+        references:
+        - fieldName: Action
+          value:
+            rid: 6670748102051496113
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
+        childIds:
+        - 68ff2196-c0cb-493e-a89c-60576f987b2a
+      - name: Aespera
+        id: 68ff2196-c0cb-493e-a89c-60576f987b2a
+        position: {x: 1305, y: 14}
+        node:
+          rid: 6670748102051496114
+        references:
+        - fieldName: Perception
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Perceptions.Perception, BehaviourAPI.Core,
+            Version=0.0.0.0, Culture=neutral, PublicKeyToken=null
+        - fieldName: Action
+          value:
+            rid: -2
+          fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
+            Culture=neutral, PublicKeyToken=null
+        parentIds:
+        - 09495590-b8b7-4a16-aed4-0135194cd78a
+        childIds:
+        - c226d47f-a4a4-401c-b753-3e91a612cd6a
     pushPerceptions:
     - name: turno
       targetNodeIds:
       - c239ecfc-247a-43e7-a11e-28f94a505c2e
+    - name: comidaLista
+      targetNodeIds:
+      - 73b689be-6bac-4d91-ab43-ae4356df0384
+    - name: motoDisponible
+      targetNodeIds:
+      - 3f7be9ca-7997-457c-8c79-aac71e430897
+  sistemaMotos: {fileID: 1058091353}
+  sistemaCola: {fileID: 2075116446}
+  sistemaPreparacion: {fileID: 82990135}
+  puntoRecogida: {fileID: 633032137}
   references:
     version: 2
     RefIds:
@@ -2890,11 +3294,213 @@ MonoBehaviour:
       type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data:
         StatusFlags: 0
+    - rid: 6670748102051495938
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051495939
+      type: {class: WalkAction, ns: BehaviourAPI.UnityToolkit, asm: BehaviourAPI.UnityToolkit}
+      data:
+        Target: {x: -2.66, y: 5.51, z: 0}
+    - rid: 6670748102051495940
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 6
+    - rid: 6670748102051495941
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051495942
+      type: {class: DelayAction, ns: BehaviourAPI.UnityToolkit, asm: BehaviourAPI.UnityToolkit}
+      data:
+        delayTime: 2
+    - rid: 6670748102051495943
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 6
+    - rid: 6670748102051495944
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 0
+    - rid: 6670748102051495945
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051495946
+      type: {class: WalkAction, ns: BehaviourAPI.UnityToolkit, asm: BehaviourAPI.UnityToolkit}
+      data:
+        Target: {x: -1.32, y: 6.65, z: 0}
+    - rid: 6670748102051495947
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051495948
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 6
+    - rid: 6670748102051495949
+      type: {class: DelayAction, ns: BehaviourAPI.UnityToolkit, asm: BehaviourAPI.UnityToolkit}
+      data:
+        delayTime: 1
+    - rid: 6670748102051495950
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 6
+    - rid: 6670748102051495951
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051496062
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 0
+    - rid: 6670748102051496063
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051496110
+      type: {class: SolicitarMotoAction, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 6670748102051496111
+      type: {class: RegistrarColaAction, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 6670748102051496112
+      type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data: 
+    - rid: 6670748102051496113
+      type: {class: FinalizarTurnoAction, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 6670748102051496114
+      type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
+      data:
+        StatusFlags: 2
+    - rid: 6670748102051496115
+      type: {class: IniciarPreparacionAction, ns: , asm: Assembly-CSharp}
+      data: 
+    - rid: 6670748102051496116
+      type: {class: IrMotoAction, ns: , asm: Assembly-CSharp}
+      data: 
+--- !u!1 &984636496
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 984636497}
+  - component: {fileID: 984636498}
+  m_Layer: 0
+  m_Name: moto1
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &984636497
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 984636496}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.3, y: 2.22, z: 0}
+  m_LocalScale: {x: -0.25281486, y: 0.25281486, z: 0.25281486}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1058091352}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &984636498
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 984636496}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 4851273947426791366, guid: a31863dfa31a78e4683ab30b36c20a4d, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!4 &991570634 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 3833677921414471471, guid: 48503eaeee314aa43b70e542f3a52656, type: 3}
   m_PrefabInstance: {fileID: 2044835592023789898}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1011506913
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1011506914}
+  m_Layer: 0
+  m_Name: GameObject
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1011506914
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1011506913}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -3.31, y: 5.64, z: -0.96496}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1058091351
 GameObject:
   m_ObjectHideFlags: 0
@@ -2904,8 +3510,9 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1058091352}
+  - component: {fileID: 1058091353}
   m_Layer: 0
-  m_Name: GESTORMOTOS
+  m_Name: SistemaMotos
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2923,9 +3530,28 @@ Transform:
   m_LocalPosition: {x: 0.336, y: 0.041842103, z: 0}
   m_LocalScale: {x: 0.08717208, y: 0.050668567, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 984636497}
+  - {fileID: 1173056731}
+  - {fileID: 117822926}
   m_Father: {fileID: 1086054791}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1058091353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1058091351}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7127814efb5309448851d138bc32aad0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaMotos
+  motos:
+  - {fileID: 984636497}
+  - {fileID: 1173056731}
+  - {fileID: 117822926}
 --- !u!1 &1086054789
 GameObject:
   m_ObjectHideFlags: 0
@@ -3156,6 +3782,97 @@ Transform:
   - {fileID: 633717797}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1173056730
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1173056731}
+  - component: {fileID: 1173056732}
+  m_Layer: 0
+  m_Name: moto2
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1173056731
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1173056730}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -1.3, y: -2.27, z: 0}
+  m_LocalScale: {x: -0.25281486, y: 0.25281486, z: 0.25281486}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1058091352}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!212 &1173056732
+SpriteRenderer:
+  serializedVersion: 2
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1173056730}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 0
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 0
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_ForceMeshLod: -1
+  m_MeshLodSelectionBias: 0
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: a97c105638bdf8b4a8650670310a4cd3, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 0
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_GlobalIlluminationMeshLod: 0
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_MaskInteraction: 0
+  m_Sprite: {fileID: 4851273947426791366, guid: a31863dfa31a78e4683ab30b36c20a4d, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
+  m_FlipX: 0
+  m_FlipY: 0
+  m_DrawMode: 0
+  m_Size: {x: 1, y: 1}
+  m_AdaptiveModeThreshold: 0.5
+  m_SpriteTileMode: 0
+  m_WasSpriteAssigned: 1
+  m_SpriteSortPoint: 0
 --- !u!1 &1436653994
 GameObject:
   m_ObjectHideFlags: 0
@@ -4110,6 +4827,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 512382213}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &2075116445
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2075116447}
+  - component: {fileID: 2075116446}
+  m_Layer: 0
+  m_Name: SistemaCola
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &2075116446
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075116445}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: eab691bc3892f7b45a391790f6923329, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SistemaColaRepartidores
+  segundosEspera: 3
+--- !u!4 &2075116447
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2075116445}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 12.86664, y: 1.47603, z: -0.25955}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2145307315
 GameObject:
   m_ObjectHideFlags: 0
@@ -4119,7 +4881,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2145307316}
-  - component: {fileID: 2145307317}
   m_Layer: 0
   m_Name: PuntoCola
   m_TagString: Untagged
@@ -4136,24 +4897,12 @@ Transform:
   m_GameObject: {fileID: 2145307315}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -1.385, y: 0.169, z: 0}
+  m_LocalPosition: {x: -1.085, y: 0.322, z: 0}
   m_LocalScale: {x: 0.046854995, y: 0.018367356, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1150952904}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &2145307317
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2145307315}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: bc4dbacf8806efe4da886437efe88937, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::ComprobarPunto
 --- !u!1001 &2044835592023789898
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4286,3 +5035,6 @@ SceneRoots:
   - {fileID: 1086054791}
   - {fileID: 668374422}
   - {fileID: 1150952904}
+  - {fileID: 1011506914}
+  - {fileID: 2075116447}
+  - {fileID: 82990136}

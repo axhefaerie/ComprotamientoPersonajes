@@ -10,6 +10,7 @@ public class RepartidorMovement : MonoBehaviour, IMovementComponent
     [SerializeField] private float velocidad = 2f;
     [SerializeField] private float distanciaLlegada = 0.08f;
 
+
     private Rigidbody2D rb;
     private Vector2 destino;
     private bool moviendose;
