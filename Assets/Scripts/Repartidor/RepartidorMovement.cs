@@ -1,5 +1,4 @@
 
-
 using UnityEngine;
 using BehaviourAPI.UnityToolkit;
 
@@ -9,7 +8,6 @@ public class RepartidorMovement : MonoBehaviour, IMovementComponent
     [Header("Configuración")]
     [SerializeField] private float velocidad = 2f;
     [SerializeField] private float distanciaLlegada = 0.08f;
-
 
     private Rigidbody2D rb;
     private Vector2 destino;
@@ -31,12 +29,16 @@ public class RepartidorMovement : MonoBehaviour, IMovementComponent
     {
         destino = new Vector2(targetPos.x, targetPos.y);
         moviendose = true;
+
+
     }
 
     public bool HasArrived()
     {
-        return Vector2.Distance(rb.position, destino)
-               <= distanciaLlegada;
+        float distancia = Vector2.Distance(rb.position, destino);
+
+
+        return distancia <= distanciaLlegada;
     }
 
     public void CancelMove()
@@ -54,9 +56,7 @@ public class RepartidorMovement : MonoBehaviour, IMovementComponent
         return true;
     }
 
-    public void MoveInstant(
-        Vector3 targetPos,
-        Quaternion targetRot = default)
+    public void MoveInstant(Vector3 targetPos, Quaternion targetRot = default)
     {
         Vector2 posicion = new Vector2(targetPos.x, targetPos.y);
 
@@ -67,12 +67,14 @@ public class RepartidorMovement : MonoBehaviour, IMovementComponent
 
     private void FixedUpdate()
     {
+
         if (!moviendose)
             return;
 
         if (HasArrived())
         {
             moviendose = false;
+           
             return;
         }
 

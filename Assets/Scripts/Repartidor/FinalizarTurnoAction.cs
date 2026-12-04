@@ -2,6 +2,7 @@
 using BehaviourAPI.Core;
 using BehaviourAPI.UnityToolkit;
 using BehaviourAPI.UnityToolkit.Demos;
+using UnityEngine;
 
 [System.Serializable]
 public class FinalizarTurnoAction : UnityAction
@@ -11,19 +12,25 @@ public class FinalizarTurnoAction : UnityAction
 
     protected override void OnSetContext()
     {
-        repartidor =
-            context.GameObject.GetComponent<RepartidorRunner>();
+        repartidor = context.GameObject.GetComponent<RepartidorRunner>();
 
+        finalizado = false;
+    }
+    public override void Start()
+    {
         finalizado = false;
     }
 
     public override Status Update()
     {
+        Debug.Log(">>> UPDATE DE TERMINARATENCION");
+
         if (!finalizado)
         {
             if (repartidor == null)
                 return Status.Failure;
 
+            Debug.Log(">>> LLAMANDO A FINALIZAR ATENCION");
             repartidor.FinalizarAtencion();
             finalizado = true;
         }

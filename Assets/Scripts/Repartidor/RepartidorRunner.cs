@@ -5,6 +5,8 @@ using UnityEngine;
 
 namespace BehaviourAPI.UnityToolkit.Demos
 {
+
+
     public class RepartidorRunner : EditorBehaviourRunner
     {
 
@@ -15,11 +17,16 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
         [SerializeField] private Transform puntoRecogida;
 
+        [SerializeField] private SistemaRepartos sistemaRepartos;
+
         private PushPerception _motoDisponible;
 
         public Transform MotoAsignada { get; private set; }
 
         private PushPerception _turno;
+
+        private Transform padreAntesDeSubir;
+        private PushPerception _repartoTerminado;
 
 
 
@@ -31,6 +38,11 @@ namespace BehaviourAPI.UnityToolkit.Demos
             if (pushPerceptionMap.TryGetValue("turno", out var turno))
             {
                 _turno = turno;
+                Debug.Log("Push Perception turno encontrada.");
+            }
+            else
+            {
+                Debug.LogError("No se ha encontrado la Push Perception turno.");
             }
 
             if (pushPerceptionMap.TryGetValue("motoDisponible", out var moto))
@@ -40,13 +52,28 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
             if (pushPerceptionMap.TryGetValue("comidaLista", out var comida))
                 _comidaLista = comida;
+
+            if (pushPerceptionMap.TryGetValue("repartoTerminado", out var reparto))
+                _repartoTerminado = reparto;
         }
 
 
 
         public void ActivarTurno()
         {
-            _turno?.Fire();
+            Debug.Log("[" + name + "] RECIBIENDO TURNO");
+
+            if (_turno == null)
+            {
+                Debug.LogError("La Push Perception turno no está asignada.");
+                return;
+            }
+
+            Debug.Log("ANTES DE DISPARAR TURNO");
+
+            _turno.Fire();
+
+            Debug.Log("DESPUES DE DISPARAR TURNO");
         }
 
         public void SolicitarMoto()
@@ -77,6 +104,8 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
         public void FinalizarAtencion()
         {
+            Debug.Log("[" + name + "] FINALIZANDO ATENCION");
+
             sistemaCola?.TerminarAtencion(this);
         }
 
@@ -96,11 +125,45 @@ namespace BehaviourAPI.UnityToolkit.Demos
             }
 
             _comidaLista.Fire();
+            Debug.Log("========== COMIDA PREPARADA ==========");
         }
 
         public Transform ObtenerPuntoRecogida()
         {
             return puntoRecogida;
+        }
+
+        public void SubirseAMoto()
+        {
+            if (MotoAsignada == null)
+            {
+                Debug.LogError("No hay ninguna moto asignada.");
+                return;
+            }
+
+            padreAntesDeSubir = transform.parent;
+
+            transform.SetParent(MotoAsignada);
+            transform.localPosition = Vector3.zero;
+            transform.localRotation = Quaternion.identity;
+
+            Debug.Log("El repartidor se ha subido a " + MotoAsignada.name);
+        }
+
+        public void IniciarReparto()
+        {
+            sistemaRepartos?.IniciarReparto(this);
+        }
+
+        public void BajarseDeMoto()
+        {
+            transform.SetParent(padreAntesDeSubir, true);
+            padreAntesDeSubir = null;
+        }
+
+        public void NotificarRepartoTerminado()
+        {
+            _repartoTerminado?.Fire();
         }
     }
 }

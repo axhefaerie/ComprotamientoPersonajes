@@ -20,8 +20,10 @@ public class SistemaColaRepartidores : MonoBehaviour
 
     public void Registrar(RepartidorRunner repartidor)
     {
-        if (repartidor == null ||
-            !registrados.Add(repartidor))
+        if (repartidor == null)
+            return;
+
+        if (!registrados.Add(repartidor))
             return;
 
         cola.Enqueue(repartidor);
@@ -29,9 +31,7 @@ public class SistemaColaRepartidores : MonoBehaviour
         Debug.Log("Repartidor registrado. En cola: " + cola.Count);
 
         if (rutinaCola == null)
-        {
             rutinaCola = StartCoroutine(ProcesarCola());
-        }
     }
 
     private IEnumerator ProcesarCola()
@@ -43,22 +43,23 @@ public class SistemaColaRepartidores : MonoBehaviour
             if (atendiendo == null)
                 continue;
 
-            Debug.Log("Esperando turno para el repartidor.");
+            Debug.Log("Esperando turno para: " + atendiendo.name);
 
             yield return new WaitForSeconds(segundosEspera);
 
-            if (atendiendo != null)
-            {
-                Debug.Log("¡Turno concedido!");
-                atendiendo.ActivarTurno();
-            }
+            if (atendiendo == null)
+                continue;
 
-            // No atender al siguiente hasta que termine el pedido.
+            Debug.Log("¡Turno concedido a: " + atendiendo.name);
+
+            atendiendo.ActivarTurno();
+
+            // Esperar hasta que termine su atención.
             while (atendiendo != null)
-            {
                 yield return null;
-            }
         }
+
+        Debug.Log("La cola está vacía. Esperando nuevos repartidores.");
 
         rutinaCola = null;
     }
@@ -66,7 +67,10 @@ public class SistemaColaRepartidores : MonoBehaviour
     public void TerminarAtencion(RepartidorRunner repartidor)
     {
         if (repartidor == null || repartidor != atendiendo)
+        {
+            Debug.LogWarning("Se ha intentado terminar un turno que no corresponde.");
             return;
+        }
 
         registrados.Remove(repartidor);
         atendiendo = null;

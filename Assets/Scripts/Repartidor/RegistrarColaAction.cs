@@ -1,34 +1,27 @@
-
 using BehaviourAPI.Core;
 using BehaviourAPI.UnityToolkit;
 using BehaviourAPI.UnityToolkit.Demos;
+using UnityEngine;
 
 [System.Serializable]
 public class RegistrarColaAction : UnityAction
 {
     private RepartidorRunner repartidor;
-    private bool registrado;
 
     protected override void OnSetContext()
     {
-        repartidor =
-            context.GameObject.GetComponent<RepartidorRunner>();
-
-        registrado = false;
+        repartidor = context.GameObject.GetComponent<RepartidorRunner>();
     }
 
     public override Status Update()
     {
-        if (!registrado)
-        {
-            if (repartidor == null)
-                return Status.Failure;
+        if (repartidor == null)
+            return Status.Failure;
 
-            repartidor.RegistrarEnCola();
-            registrado = true;
-        }
+        Debug.Log("REGISTRAR COLA: Update ejecutado");
+
+        repartidor.RegistrarEnCola();
 
         return Status.Running;
     }
 }
-
