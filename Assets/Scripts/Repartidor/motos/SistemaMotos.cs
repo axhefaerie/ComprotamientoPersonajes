@@ -26,6 +26,7 @@ public class SistemaMotos : MonoBehaviour
 
     public void SolicitarMoto(RepartidorRunner repartidor)
     {
+        Debug.Log("[MOTOS] SolicitarMoto: " + repartidor.name);
         if (repartidor == null ||
             asignaciones.ContainsKey(repartidor) ||
             esperando.Contains(repartidor))
@@ -74,6 +75,7 @@ public class SistemaMotos : MonoBehaviour
 
     private void AsignarMoto(RepartidorRunner repartidor, int indice)
     {
+        Debug.Log("[MOTOS] SolicitarMoto: " + repartidor.name);
         ocupadas[indice] = true;
         asignaciones[repartidor] = indice;
 

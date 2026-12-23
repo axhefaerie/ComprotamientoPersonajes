@@ -23,14 +23,11 @@ public class FinalizarTurnoAction : UnityAction
 
     public override Status Update()
     {
-        Debug.Log(">>> UPDATE DE TERMINARATENCION");
-
         if (!finalizado)
         {
             if (repartidor == null)
                 return Status.Failure;
 
-            Debug.Log(">>> LLAMANDO A FINALIZAR ATENCION");
             repartidor.FinalizarAtencion();
             finalizado = true;
         }

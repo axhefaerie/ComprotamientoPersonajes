@@ -5,8 +5,6 @@ using UnityEngine;
 
 namespace BehaviourAPI.UnityToolkit.Demos
 {
-
-
     public class RepartidorRunner : EditorBehaviourRunner
     {
 
@@ -27,10 +25,6 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
         private Transform padreAntesDeSubir;
         private PushPerception _repartoTerminado;
-
-
-
-
         protected override void ModifyGraphs(
             Dictionary<string, BehaviourGraph> graphMap,
             Dictionary<string, PushPerception> pushPerceptionMap)
@@ -38,11 +32,6 @@ namespace BehaviourAPI.UnityToolkit.Demos
             if (pushPerceptionMap.TryGetValue("turno", out var turno))
             {
                 _turno = turno;
-                Debug.Log("Push Perception turno encontrada.");
-            }
-            else
-            {
-                Debug.LogError("No se ha encontrado la Push Perception turno.");
             }
 
             if (pushPerceptionMap.TryGetValue("motoDisponible", out var moto))
@@ -57,22 +46,12 @@ namespace BehaviourAPI.UnityToolkit.Demos
                 _repartoTerminado = reparto;
         }
 
-
-
         public void ActivarTurno()
         {
             Debug.Log("[" + name + "] RECIBIENDO TURNO");
-
-            if (_turno == null)
-            {
-                Debug.LogError("La Push Perception turno no está asignada.");
-                return;
-            }
-
-            Debug.Log("ANTES DE DISPARAR TURNO");
+            if (_turno == null) return;
 
             _turno.Fire();
-
             Debug.Log("DESPUES DE DISPARAR TURNO");
         }
 
@@ -83,6 +62,7 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
         public void RecibirMoto(Transform moto)
         {
+            Debug.Log("[MOTOS] RecibirMoto: " + (moto != null ? moto.name : "NULL"));
             MotoAsignada = moto;
             _motoDisponible?.Fire();
         }
@@ -99,13 +79,12 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
         public void RegistrarEnCola()
         {
+            Debug.Log("[" + name + "] REGISTRAR EN COLA LLAMADO");
             sistemaCola?.Registrar(this);
         }
 
         public void FinalizarAtencion()
         {
-            Debug.Log("[" + name + "] FINALIZANDO ATENCION");
-
             sistemaCola?.TerminarAtencion(this);
         }
 
@@ -116,8 +95,6 @@ namespace BehaviourAPI.UnityToolkit.Demos
 
         public void ComidaPreparada()
         {
-            Debug.Log("RepartidorRunner: enviando percepción comidaLista");
-
             if (_comidaLista == null)
             {
                 Debug.LogError("ERROR: La percepción comidaLista no está asignada.");
@@ -125,7 +102,7 @@ namespace BehaviourAPI.UnityToolkit.Demos
             }
 
             _comidaLista.Fire();
-            Debug.Log("========== COMIDA PREPARADA ==========");
+            Debug.Log("COMIDA PREPARADA");
         }
 
         public Transform ObtenerPuntoRecogida()

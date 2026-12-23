@@ -7,7 +7,6 @@ using UnityEngine;
 public class RegistrarColaAction : UnityAction
 {
     private RepartidorRunner repartidor;
-
     protected override void OnSetContext()
     {
         repartidor = context.GameObject.GetComponent<RepartidorRunner>();
@@ -18,10 +17,7 @@ public class RegistrarColaAction : UnityAction
         if (repartidor == null)
             return Status.Failure;
 
-        Debug.Log("REGISTRAR COLA: Update ejecutado");
-
         repartidor.RegistrarEnCola();
-
-        return Status.Running;
+        return Status.Success;
     }
 }

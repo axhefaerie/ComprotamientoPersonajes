@@ -962,7 +962,7 @@ MonoBehaviour:
         - 7380ea0e-5067-4a1a-b45a-eb28d032c349
       - name: atencion
         id: 02047930-f3f1-4700-b8b5-eab80f6b4ecd
-        position: {x: -19, y: -249}
+        position: {x: -48, y: -200}
         node:
           rid: 891130425675612242
         references:
@@ -2971,7 +2971,7 @@ MonoBehaviour:
       nodes:
       - name: LlegarCola
         id: d6843a4e-35fb-4392-966c-921516a3a675
-        position: {x: 1525, y: 1382}
+        position: {x: 1618, y: 1224}
         node:
           rid: 6670748097107984455
         references:
@@ -2981,12 +2981,12 @@ MonoBehaviour:
           fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
             Culture=neutral, PublicKeyToken=null
         parentIds:
-        - 29e8227f-c3a5-400f-80ef-11433da7238d
+        - 68ff2196-c0cb-493e-a89c-60576f987b2a
         childIds:
         - 241175cc-29ca-4158-bd02-2778502cbdad
       - name: EsperarTurno
         id: 68baecbb-f1fd-47ee-b1b7-19d0d208de8c
-        position: {x: 1072, y: 1117}
+        position: {x: 1121, y: 1094}
         node:
           rid: 6670748097107984456
         references:
@@ -3001,7 +3001,7 @@ MonoBehaviour:
         - c239ecfc-247a-43e7-a11e-28f94a505c2e
       - name: "Lleg\xF3"
         id: 241175cc-29ca-4158-bd02-2778502cbdad
-        position: {x: 1201, y: 1316}
+        position: {x: 1352, y: 1224}
         node:
           rid: 6670748097107984458
         references:
@@ -3021,7 +3021,7 @@ MonoBehaviour:
         - 68baecbb-f1fd-47ee-b1b7-19d0d208de8c
       - name: PedirComida
         id: cea5e0f8-d210-4a89-a4e3-b39c5eb695f9
-        position: {x: 886, y: 942}
+        position: {x: 1144, y: 720}
         node:
           rid: 6670748097107984460
         references:
@@ -3036,7 +3036,7 @@ MonoBehaviour:
         - 88d85918-d2f9-485f-b803-bd5a1f30beb6
       - name: LlegaTurno
         id: c239ecfc-247a-43e7-a11e-28f94a505c2e
-        position: {x: 1209, y: 900}
+        position: {x: 1180, y: 887}
         node:
           rid: 6670748097107984461
         references:
@@ -3066,12 +3066,12 @@ MonoBehaviour:
           fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
             Culture=neutral, PublicKeyToken=null
         parentIds:
-        - 68ff2196-c0cb-493e-a89c-60576f987b2a
+        - 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
         childIds:
         - 73b689be-6bac-4d91-ab43-ae4356df0384
       - name: Pide
         id: 88d85918-d2f9-485f-b803-bd5a1f30beb6
-        position: {x: 894, y: 761}
+        position: {x: 1203, y: 519}
         node:
           rid: 6670748102051495940
         references:
@@ -3091,7 +3091,7 @@ MonoBehaviour:
         - 4464a3e9-662c-4982-9c1c-86e80c081133
       - name: RealizarPedido
         id: 4464a3e9-662c-4982-9c1c-86e80c081133
-        position: {x: 941, y: 625}
+        position: {x: 1219, y: 330}
         node:
           rid: 6670748102051495941
         references:
@@ -3106,7 +3106,7 @@ MonoBehaviour:
         - 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
       - name: DespuesDePedir
         id: 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
-        position: {x: 1004, y: 445}
+        position: {x: 1259, y: 93}
         node:
           rid: 6670748102051495943
         references:
@@ -3123,7 +3123,7 @@ MonoBehaviour:
         parentIds:
         - 4464a3e9-662c-4982-9c1c-86e80c081133
         childIds:
-        - 09495590-b8b7-4a16-aed4-0135194cd78a
+        - c226d47f-a4a4-401c-b753-3e91a612cd6a
       - name: PedidoPreparado
         id: 73b689be-6bac-4d91-ab43-ae4356df0384
         position: {x: 1628, y: 284}
@@ -3266,7 +3266,7 @@ MonoBehaviour:
         - 6f264437-bad1-4210-927d-41becb5a60e3
       - name: TerminarAtencion
         id: 09495590-b8b7-4a16-aed4-0135194cd78a
-        position: {x: 1130, y: 270}
+        position: {x: 2172, y: 1205}
         node:
           rid: 6670748102051496112
         references:
@@ -3276,12 +3276,12 @@ MonoBehaviour:
           fieldType: BehaviourAPI.Core.Actions.Action, BehaviourAPI.Core, Version=0.0.0.0,
             Culture=neutral, PublicKeyToken=null
         parentIds:
-        - 53663c9b-5d35-4d69-b86b-58a5cb23ed0b
+        - 29e8227f-c3a5-400f-80ef-11433da7238d
         childIds:
         - 68ff2196-c0cb-493e-a89c-60576f987b2a
       - name: Aespera
         id: 68ff2196-c0cb-493e-a89c-60576f987b2a
-        position: {x: 1294, y: 77}
+        position: {x: 1909, y: 1216}
         node:
           rid: 6670748102051496114
         references:
@@ -3298,7 +3298,7 @@ MonoBehaviour:
         parentIds:
         - 09495590-b8b7-4a16-aed4-0135194cd78a
         childIds:
-        - c226d47f-a4a4-401c-b753-3e91a612cd6a
+        - d6843a4e-35fb-4392-966c-921516a3a675
       - name: SubirMoto
         id: 17b90c8a-a5a3-4ccd-aa2f-97c888909f64
         position: {x: 1958, y: 245}
@@ -3406,7 +3406,7 @@ MonoBehaviour:
         - d1e4c225-69c5-42a4-815b-be505eedb9da
       - name: VolverACola
         id: 29e8227f-c3a5-400f-80ef-11433da7238d
-        position: {x: 1899, y: 1255}
+        position: {x: 2338, y: 1018}
         node:
           rid: 6670748148016873549
         references:
@@ -3423,7 +3423,7 @@ MonoBehaviour:
         parentIds:
         - d1e4c225-69c5-42a4-815b-be505eedb9da
         childIds:
-        - d6843a4e-35fb-4392-966c-921516a3a675
+        - 09495590-b8b7-4a16-aed4-0135194cd78a
     pushPerceptions:
     - name: turno
       targetNodeIds:
@@ -3459,7 +3459,7 @@ MonoBehaviour:
     - rid: 6670748097107984458
       type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data:
-        StatusFlags: 6
+        StatusFlags: 2
     - rid: 6670748097107984459
       type: {class: WalkAction, ns: BehaviourAPI.UnityToolkit, asm: BehaviourAPI.UnityToolkit}
       data:
@@ -3470,7 +3470,7 @@ MonoBehaviour:
     - rid: 6670748097107984461
       type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data:
-        StatusFlags: 0
+        StatusFlags: 2
     - rid: 6670748102051495938
       type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data: 
@@ -3492,7 +3492,7 @@ MonoBehaviour:
     - rid: 6670748102051495944
       type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data:
-        StatusFlags: 0
+        StatusFlags: 2
     - rid: 6670748102051495945
       type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data: 
@@ -3521,7 +3521,7 @@ MonoBehaviour:
     - rid: 6670748102051496062
       type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data:
-        StatusFlags: 0
+        StatusFlags: 2
     - rid: 6670748102051496063
       type: {class: State, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data: 
@@ -3573,7 +3573,7 @@ MonoBehaviour:
     - rid: 6670748148016873547
       type: {class: StateTransition, ns: BehaviourAPI.StateMachines, asm: BehaviourAPI.StateMachines}
       data:
-        StatusFlags: 0
+        StatusFlags: 2
     - rid: 6670748148016873548
       type: {class: WalkAction, ns: BehaviourAPI.UnityToolkit, asm: BehaviourAPI.UnityToolkit}
       data:

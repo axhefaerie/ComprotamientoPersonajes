@@ -16,6 +16,11 @@ public class IniciarRepartoAction : UnityAction
         iniciado = false;
     }
 
+    public override void Start()
+    {
+        iniciado = false;
+    }
+
     public override Status Update()
     {
         if (repartidor == null)

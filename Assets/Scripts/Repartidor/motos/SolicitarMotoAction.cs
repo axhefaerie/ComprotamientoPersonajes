@@ -15,20 +15,22 @@ public class SolicitarMotoAction : UnityAction
         solicitado = false;
     }
 
+    public override void Start()
+    {
+        solicitado = false;
+    }
+
     public override Status Update()
     {
         if (!solicitado)
         {
             if (repartidor == null)
             {
-                Debug.LogError("No se encuentra RepartidorRunner.");
                 return Status.Failure;
             }
-
             repartidor.SolicitarMoto();
             solicitado = true;
         }
-
-        return Status.Running;
+         return repartidor.MotoAsignada != null ? Status.Success : Status.Running;
     }
 }

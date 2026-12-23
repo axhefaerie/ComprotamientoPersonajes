@@ -15,21 +15,19 @@ public class IniciarPreparacionAction : UnityAction
         iniciada = false;
     }
 
+    public override void Start()
+    {
+        iniciada = false;
+    }
+
     public override Status Update()
     {
         if (!iniciada)
         {
-            if (repartidor == null)
-                return Status.Failure;
-
-            Debug.Log("========== INICIANDO PREPARACION DEL PEDIDO ==========");
-
-          
-
+            if (repartidor == null) return Status.Failure;
             repartidor.IniciarPreparacion();
             iniciada = true;
         }
-
-        return Status.Running;
+        return Status.Success;
     }
 }

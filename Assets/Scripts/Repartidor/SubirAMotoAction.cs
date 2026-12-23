@@ -15,6 +15,11 @@ public class SubirAMotoAction : UnityAction
         subido = false;
     }
 
+    public override void Start()
+    {
+        subido = false;
+    }
+
     public override Status Update()
     {
         if (repartidor == null)

@@ -6,28 +6,25 @@ using BehaviourAPI.UnityToolkit.Demos;
 
 public class SistemaColaRepartidores : MonoBehaviour
 {
-    [Header("Tiempo de espera entre turnos")]
     [SerializeField] private float segundosEspera = 3f;
 
-    private Queue<RepartidorRunner> cola =
-        new Queue<RepartidorRunner>();
-
-    private HashSet<RepartidorRunner> registrados =
-        new HashSet<RepartidorRunner>();
+    private Queue<RepartidorRunner> cola = new Queue<RepartidorRunner>();
+    private HashSet<RepartidorRunner> registrados = new HashSet<RepartidorRunner>();
 
     private RepartidorRunner atendiendo;
     private Coroutine rutinaCola;
 
     public void Registrar(RepartidorRunner repartidor)
     {
-        if (repartidor == null)
+        if (repartidor == null) return;
+        // Si ya está esperando o siendo atendido, no duplicar
+        if (registrados.Contains(repartidor))
+        {
+            Debug.LogWarning("Registrar: " + repartidor.name + " ya estaba registrado, ignorado.");
             return;
-
-        if (!registrados.Add(repartidor))
-            return;
-
+        }
+        registrados.Add(repartidor);
         cola.Enqueue(repartidor);
-
         Debug.Log("Repartidor registrado. En cola: " + cola.Count);
 
         if (rutinaCola == null)
